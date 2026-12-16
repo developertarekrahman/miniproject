@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Tarek Rahman</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Contact Me</h1>
+      <p>Send Me a Message Using the Form Below</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+
+    <section>
+      <h2>Contact Form</h2>
+
+      <form id="contactForm" action="#" method="post">
+        <label for="name">Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        />
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email address"
+          required
+        />
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Write your message here"
+        ></textarea>
+
+        <label>Select Your Interests</label>
+        <div class="checkbox-group">
+          <label for="webdesign">
+            <input
+              type="checkbox"
+              id="webdesign"
+              name="interest"
+              value="Web Design"
+            />
+            Web Design
+          </label>
+          <label for="programming">
+            <input
+              type="checkbox"
+              id="programming"
+              name="interest"
+              value="Programming"
+            />
+            Programming
+          </label>
+          <label for="database">
+            <input
+              type="checkbox"
+              id="database"
+              name="interest"
+              value="Database"
+            />
+            Database
+          </label>
+        </div>
+
+        <label>Preferred Contact Method</label>
+        <div class="radio-group">
+          <label for="byemail">
+            <input
+              type="radio"
+              id="byemail"
+              name="contactmethod"
+              value="Email"
+              checked
+            />
+            Email
+          </label>
+          <label for="byphone">
+            <input
+              type="radio"
+              id="byphone"
+              name="contactmethod"
+              value="Phone"
+            />
+            Phone
+          </label>
+        </div>
+
+        <label for="course">Department / Course</label>
+        <select id="course" name="course">
+          <option value="computing">Computer Science and Engineering</option>
+          <option value="computing">Computing Systems</option>
+          <option value="software">Software Engineering</option>
+          <option value="business">Business Information Technology</option>
+          <option value="data">Data Science</option>
+        </select>
+
+        <div class="buttons">
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>Other Ways to Reach Me</h2>
+      <ul>
+        <li><strong>Email:</strong> tarekrahman@example.com</li>
+        <li><strong>Location:</strong> Sylhet, Bangladesh</li>
+        <li><strong>GitHub:</strong> github.com/your-username</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Tarek Rahman. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
